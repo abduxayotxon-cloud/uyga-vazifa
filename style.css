@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #c86620, #e6a543); 
+    font-family: Arial, sans-serif;
+}
+
+.clock-container {
+    background-color: #ffcc00; 
+    padding: 70px;
+    border-radius: 4px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.box {
+    background-color: #1a1510;
+    width: 140px;
+    padding: 25px 0;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.number {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.label {
+    font-size: 0.8rem;
+    margin-top: 5px;
+    color: #a0a0a0;
+}
